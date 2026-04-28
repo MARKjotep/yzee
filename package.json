@@ -1,0 +1,33 @@
+{
+  "name": "yzee",
+  "version": "0.0.01",
+  "description": "yzee JS client framework",
+  "author": "Marky <markjotep@gmail.com>",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "init": "bun update && mkdir -p ./src ./dist ./test ./types && {  [ ! -f ./src/index.tsx ] && touch ./src/index.tsx; }"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MARKjotep/yzee.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MARKjotep/yzee/issues"
+  },
+  "homepage": "https://github.com/MARKjotep/yzee#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "@coff-r/oven": "link:@coff-r/oven",
+    "@coff-r/x": "link:@coff-r/x"
+  },
+  "peerDependencies": {},
+  "directories": {
+    "test": "test"
+  },
+  "type": "module"
+}
